@@ -1,0 +1,132 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RBPROSPER ELECTRICALS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="logo">RBPROSPER ELECTRICALS</div>
+
+        <!-- Three-line menu button -->
+        <button class="menu-btn" id="menuBtn" aria-label="Open menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <!-- Pop-up Menu -->
+        <nav class="dropdown-menu" id="dropdownMenu">
+            <button data-section="configuration">
+                1. Circuit Configuration
+            </button>
+
+            <button data-section="guidelines">
+                2. Home Electrification Guidelines
+            </button>
+
+            <button data-section="gadgets">
+                3. Electrical Installation Gadgets and Components
+            </button>
+
+            <button data-section="safety">
+                4. Electrical Safety Measures
+            </button>
+        </nav>
+    </header>
+
+
+    <!-- Home Page -->
+    <main id="home" class="home-page">
+
+        <section class="hero">
+            <div class="floating-text">
+                WELCOME TO RBPROSPER ELECTRICALS
+            </div>
+
+            <p class="subtitle">
+                Electrical Wiring, Circuits & Components
+            </p>
+
+            <p class="intro">
+                Explore electrical circuits, wiring configurations,
+                installation components and essential electrical
+                safety practices.
+            </p>
+
+            <button class="explore-btn" id="exploreBtn">
+                EXPLORE ELECTRICALS
+            </button>
+        </section>
+
+
+        <!-- Feature Cards -->
+        <section class="cards">
+
+            <div class="card">
+                <div class="card-icon">⚡</div>
+                <h2>Circuits</h2>
+                <p>
+                    Learn about series, parallel and other
+                    electrical circuit configurations.
+                </p>
+            </div>
+
+            <div class="card">
+                <div class="card-icon">⌂</div>
+                <h2>Home Wiring</h2>
+                <p>
+                    Understand basic principles of safe
+                    domestic electrical installation.
+                </p>
+            </div>
+
+            <div class="card">
+                <div class="card-icon">🔧</div>
+                <h2>Components</h2>
+                <p>
+                    Discover common electrical tools,
+                    gadgets and installation components.
+                </p>
+            </div>
+
+            <div class="card">
+                <div class="card-icon">⚠</div>
+                <h2>Safety</h2>
+                <p>
+                    Learn important precautions for
+                    working around electrical systems.
+                </p>
+            </div>
+
+        </section>
+    </main>
+
+
+    <!-- Dynamic Content Area -->
+    <section id="contentPage" class="content-page hidden">
+
+        <button id="backBtn" class="back-btn">
+            ← Back Home
+        </button>
+
+        <div id="content"></div>
+
+    </section>
+
+
+    <footer>
+        <p>© 2026 RBPROSPER ELECTRICALS</p>
+        <p>Electrical Wiring • Circuits • Components • Safety</p>
+    </footer>
+
+
+    <script src="script.js"></script>
+</body>
+</html>

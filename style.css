@@ -1,0 +1,490 @@
+/* ================================
+   GENERAL SETTINGS
+================================ */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #ffffff;
+    color: #000000;
+    min-height: 100vh;
+}
+
+/* Black font with glowing edges */
+h1,
+h2,
+h3,
+p,
+button,
+.logo,
+.floating-text,
+.subtitle {
+    color: #000000;
+    text-shadow:
+        0 0 2px #ffffff,
+        0 0 5px rgba(0, 0, 0, 0.35),
+        0 0 10px rgba(0, 0, 0, 0.15);
+}
+
+
+/* ================================
+   HEADER
+================================ */
+
+.header {
+    width: 100%;
+    height: 75px;
+    background: #ffffff;
+    border-bottom: 2px solid #000000;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 25px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 20px;
+    font-weight: 900;
+    font-style: italic;
+    letter-spacing: 1px;
+}
+
+
+/* ================================
+   THREE-LINE MENU
+================================ */
+
+.menu-btn {
+    width: 48px;
+    height: 48px;
+    border: 2px solid #000000;
+    background: #ffffff;
+    border-radius: 8px;
+    cursor: pointer;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+
+    transition: 0.3s ease;
+}
+
+.menu-btn span {
+    width: 25px;
+    height: 3px;
+    background: #000000;
+    border-radius: 10px;
+    transition: 0.3s ease;
+}
+
+.menu-btn:hover {
+    box-shadow:
+        0 0 5px #000000,
+        0 0 15px rgba(0, 0, 0, 0.4);
+    transform: scale(1.05);
+}
+
+
+/* ================================
+   DROPDOWN MENU
+================================ */
+
+.dropdown-menu {
+    position: absolute;
+    top: 68px;
+    right: 20px;
+
+    width: 320px;
+    background: #ffffff;
+
+    border: 2px solid #000000;
+    border-radius: 12px;
+
+    padding: 10px;
+
+    box-shadow:
+        0 5px 20px rgba(0, 0, 0, 0.25);
+
+    display: none;
+}
+
+.dropdown-menu.active {
+    display: block;
+    animation: menuAppear 0.25s ease;
+}
+
+.dropdown-menu button {
+    width: 100%;
+    text-align: left;
+
+    padding: 15px 12px;
+
+    border: none;
+    border-bottom: 1px solid #cccccc;
+
+    background: #ffffff;
+
+    font-size: 15px;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.25s ease;
+}
+
+.dropdown-menu button:last-child {
+    border-bottom: none;
+}
+
+.dropdown-menu button:hover {
+    background: #eeeeee;
+    padding-left: 20px;
+
+    text-shadow:
+        0 0 3px #000000,
+        0 0 8px rgba(0, 0, 0, 0.5);
+}
+
+
+/* ================================
+   HOME PAGE
+================================ */
+
+.home-page {
+    min-height: calc(100vh - 75px);
+}
+
+.hero {
+    min-height: 520px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+
+    padding: 50px 20px;
+
+    background:
+        radial-gradient(circle at center,
+        #ffffff 0%,
+        #f7f7f7 50%,
+        #eeeeee 100%);
+}
+
+
+/* Floating Welcome Text */
+
+.floating-text {
+    font-size: clamp(30px, 6vw, 65px);
+    font-weight: 900;
+    font-style: italic;
+
+    max-width: 1000px;
+
+    animation: floating 3s ease-in-out infinite;
+
+    letter-spacing: 2px;
+    line-height: 1.2;
+}
+
+.subtitle {
+    margin-top: 25px;
+
+    font-size: 22px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.intro {
+    max-width: 700px;
+    margin-top: 15px;
+
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+
+/* ================================
+   EXPLORE BUTTON
+================================ */
+
+.explore-btn {
+    margin-top: 30px;
+
+    padding: 15px 30px;
+
+    border: 2px solid #000000;
+    border-radius: 30px;
+
+    background: #ffffff;
+
+    font-weight: bold;
+    font-size: 15px;
+
+    cursor: pointer;
+
+    transition: 0.3s ease;
+}
+
+.explore-btn:hover {
+    background: #000000;
+    color: #ffffff;
+
+    box-shadow:
+        0 0 8px #000000,
+        0 0 20px rgba(0, 0, 0, 0.5);
+
+    transform: translateY(-3px);
+}
+
+
+/* ================================
+   CARDS
+================================ */
+
+.cards {
+    max-width: 1200px;
+    margin: auto;
+
+    padding: 50px 25px;
+
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.card {
+    background: #ffffff;
+
+    border: 2px solid #000000;
+    border-radius: 15px;
+
+    padding: 25px;
+
+    text-align: center;
+
+    transition: 0.3s ease;
+
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.card:hover {
+    transform: translateY(-8px);
+
+    box-shadow:
+        0 0 8px #000000,
+        0 0 20px rgba(0, 0, 0, 0.25);
+}
+
+.card-icon {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.card h2 {
+    font-size: 21px;
+    font-style: italic;
+    margin-bottom: 12px;
+}
+
+.card p {
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+
+/* ================================
+   CONTENT PAGE
+================================ */
+
+.content-page {
+    min-height: 80vh;
+    padding: 40px 25px;
+
+    max-width: 1100px;
+    margin: auto;
+}
+
+.hidden {
+    display: none;
+}
+
+.back-btn {
+    padding: 10px 20px;
+
+    background: #ffffff;
+    border: 2px solid #000000;
+    border-radius: 8px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+    margin-bottom: 30px;
+}
+
+.back-btn:hover {
+    background: #000000;
+    color: #ffffff;
+
+    box-shadow:
+        0 0 10px rgba(0, 0, 0, 0.6);
+}
+
+.content-box {
+    border: 2px solid #000000;
+    border-radius: 15px;
+
+    padding: 30px;
+
+    background: #ffffff;
+
+    box-shadow:
+        0 5px 20px rgba(0, 0, 0, 0.12);
+}
+
+.content-box h1 {
+    font-size: 30px;
+    font-weight: 900;
+    font-style: italic;
+    margin-bottom: 20px;
+}
+
+.content-box h2 {
+    margin-top: 25px;
+    margin-bottom: 10px;
+}
+
+.content-box p,
+.content-box li {
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+.content-box ul {
+    margin-left: 25px;
+}
+
+
+/* ================================
+   FOOTER
+================================ */
+
+footer {
+    text-align: center;
+
+    padding: 25px;
+
+    border-top: 2px solid #000000;
+
+    background: #ffffff;
+
+    font-size: 13px;
+}
+
+
+/* ================================
+   ANIMATIONS
+================================ */
+
+@keyframes floating {
+
+    0% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-12px);
+    }
+
+    100% {
+        transform: translateY(0);
+    }
+}
+
+@keyframes menuAppear {
+
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* ================================
+   MOBILE RESPONSIVENESS
+================================ */
+
+@media (max-width: 850px) {
+
+    .cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .floating-text {
+        font-size: 38px;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .header {
+        height: 65px;
+        padding: 0 15px;
+    }
+
+    .logo {
+        font-size: 15px;
+    }
+
+    .dropdown-menu {
+        width: calc(100% - 30px);
+        right: 15px;
+        top: 60px;
+    }
+
+    .hero {
+        min-height: 480px;
+    }
+
+    .floating-text {
+        font-size: 30px;
+    }
+
+    .subtitle {
+        font-size: 18px;
+    }
+
+    .intro {
+        font-size: 15px;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+        padding: 30px 20px;
+    }
+
+    .content-box {
+        padding: 20px;
+    }
+}
